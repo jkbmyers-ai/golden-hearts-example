@@ -1,0 +1,8 @@
+# Source design exports (kept out of the repo)
+ChatGPT Image*.png
+
+# Tooling
+.claude/
+node_modules/
+.DS_Store
+Thumbs.db
